@@ -1,0 +1,2 @@
+# Only config_backup.py needs this, and only for real (non --dry-run) runs.
+netmiko>=4.3

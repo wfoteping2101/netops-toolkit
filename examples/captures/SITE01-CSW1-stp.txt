@@ -1,0 +1,6 @@
+                                        Root    Hello Max Fwd
+Vlan                   Root ID          Cost    Time  Age Dly  Root Port
+---------------- -------------------- --------- ----- --- ---  ------------
+VLAN0010          4106 aabb.cc00.0100         0    2   20  15
+VLAN0020          4116 aabb.cc00.0100         0    2   20  15
+VLAN0030          4126 aabb.cc00.0100         0    2   20  15

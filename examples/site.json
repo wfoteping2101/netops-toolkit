@@ -1,0 +1,14 @@
+{
+  "site": "SITE-01",
+  "supernet": "10.40.0.0/22",
+  "growth": 0.25,
+  "reserved": 10,
+  "vlans": [
+    {"id": 10, "name": "STAFF", "hosts": 300},
+    {"id": 20, "name": "VOICE", "hosts": 80},
+    {"id": 30, "name": "GUEST", "hosts": 60},
+    {"id": 40, "name": "CAMERAS", "hosts": 40},
+    {"id": 60, "name": "PRINTERS", "hosts": 20},
+    {"id": 99, "name": "MGMT", "hosts": 30}
+  ]
+}

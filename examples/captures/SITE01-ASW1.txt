@@ -1,0 +1,47 @@
+SITE01-ASW1#show interfaces
+GigabitEthernet1/0/1 is up, line protocol is up (connected)
+  Hardware is Gigabit Ethernet, address is aabb.cc00.0101 (bia aabb.cc00.0101)
+  Description: RECEPTION-PC
+  MTU 1500 bytes, BW 100000 Kbit/sec, DLY 100 usec,
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive set (10 sec)
+  Half-duplex, 100Mb/s, media type is 10/100/1000BaseTX
+  input flow-control is off, output flow-control is unsupported
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 152
+     1532 packets input, 123456 bytes, 0 no buffer
+     Received 120 broadcasts (100 multicasts)
+     0 runts, 0 giants, 0 throttles
+     37 input errors, 35 CRC, 0 frame, 0 overrun, 0 ignored
+     0 watchdog, 100 multicast, 0 pause input
+     2034 packets output, 234567 bytes, 0 underruns
+     0 output errors, 12 collisions, 2 interface resets
+     0 unknown protocol drops
+     0 babbles, 4 late collision, 0 deferred
+GigabitEthernet1/0/2 is up, line protocol is up (connected)
+  Hardware is Gigabit Ethernet, address is aabb.cc00.0102 (bia aabb.cc00.0102)
+  Description: OFFICE-201
+  MTU 1500 bytes, BW 1000000 Kbit/sec, DLY 10 usec,
+  Full-duplex, 1000Mb/s, media type is 10/100/1000BaseTX
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 0
+     88213 packets input, 9912345 bytes, 0 no buffer
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     90122 packets output, 10123456 bytes, 0 underruns
+     0 output errors, 0 collisions, 1 interface resets
+     0 babbles, 0 late collision, 0 deferred
+GigabitEthernet1/0/3 is down, line protocol is down (err-disabled)
+  Hardware is Gigabit Ethernet, address is aabb.cc00.0103 (bia aabb.cc00.0103)
+  Description: CONF-ROOM
+  Auto-duplex, Auto-speed, media type is 10/100/1000BaseTX
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 0
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 output errors, 0 collisions, 3 interface resets
+GigabitEthernet1/1/1 is up, line protocol is up (connected)
+  Hardware is Gigabit Ethernet, address is aabb.cc00.0111 (bia aabb.cc00.0111)
+  Description: UPLINK-TO-CSW1
+  Full-duplex, 1000Mb/s, link type is auto, media type is 1000BaseLX SFP
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 48211
+     5512345 packets input, 912345678 bytes, 0 no buffer
+     2210 input errors, 2210 CRC, 0 frame, 0 overrun, 0 ignored
+     6012345 packets output, 1012345678 bytes, 0 underruns
+     0 output errors, 0 collisions, 0 interface resets

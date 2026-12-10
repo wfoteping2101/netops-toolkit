@@ -1,0 +1,4 @@
+hostname,host,device_type
+SITE01-CSW1,10.40.3.140,cisco_xe
+SITE01-ASW1,10.40.3.141,cisco_ios
+SITE01-ASW2,10.40.3.142,cisco_ios
